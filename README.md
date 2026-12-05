@@ -18,6 +18,6 @@
 - SSP Girls Hostel Website
 
 ### Connect with me
-- LinkedIn: https://www.linkedin.com/in/gaurav-bhosale/
+- LinkedIn: https://www.https://www.linkedin.com/in/gaurav-s-bhosale/
 
 📍 Pune, Maharashtra, India
